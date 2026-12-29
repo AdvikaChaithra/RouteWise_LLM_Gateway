@@ -6,7 +6,7 @@
 
 Point any OpenAI SDK at RouteWise instead of an LLM provider. For every request it:
 
-1. answers from cache when it is **safe** to (exact match, or a *verified* paraphrase),
+1. Answers from cache when it is **safe** to (exact match, or a *verified* paraphrase),
 2. otherwise **predicts whether a cheap model is good enough** and routes to the cheap or strong tier,
 3. calls the provider with retries, a fallback chain and per-model circuit breakers,
 4. logs tokens, estimated cost, per-stage latency and every decision.

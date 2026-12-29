@@ -30,8 +30,8 @@ goes through RouteWise, which:
    it is safe to do so;
 3. Otherwise asks a **router** whether a cheap model is good enough, and sends the request to the
    cheap or the strong tier;
-4. calls the provider with **retries, a fallback chain and circuit breakers**;
-5. logs tokens, estimated cost, per-stage latency and every decision for a **dashboard**.
+4. Calls the provider with **retries, a fallback chain and circuit breakers**;
+5. Logs tokens, estimated cost, per-stage latency and every decision for a **dashboard**.
 
 ### 1.2 The two problems it focuses on
 
