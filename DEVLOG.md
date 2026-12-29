@@ -25,10 +25,10 @@ RouteWise is an **OpenAI-compatible LLM gateway**. An application that already u
 SDK changes one line (`base_url="http://localhost:8000/v1"`) and from then on every chat request
 goes through RouteWise, which:
 
-1. checks whether the request may be answered from a cache at all;
-2. answers from an **exact cache** (Redis) or a **verified semantic cache** (FAISS + SQLite) when
+1. Checks whether the request may be answered from a cache at all;
+2. Answers from an **exact cache** (Redis) or a **verified semantic cache** (FAISS + SQLite) when
    it is safe to do so;
-3. otherwise asks a **router** whether a cheap model is good enough, and sends the request to the
+3. Otherwise asks a **router** whether a cheap model is good enough, and sends the request to the
    cheap or the strong tier;
 4. calls the provider with **retries, a fallback chain and circuit breakers**;
 5. logs tokens, estimated cost, per-stage latency and every decision for a **dashboard**.
